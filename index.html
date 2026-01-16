@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Adder & Plotter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Data Plotter</h2>
+        <div class="file-upload">
+            <label for="csvFile">Load CSV (e.g., 10,20,30,40,50):</label>
+            <input type="file" id="csvFile" accept=".csv, .txt">
+        </div>
+        <div class="input-group">
+            <input type="number" class="val-input" value="10" placeholder="Value 1">
+            <input type="number" class="val-input" value="20" placeholder="Value 2">
+            <input type="number" class="val-input" value="15" placeholder="Value 3">
+            <input type="number" class="val-input" value="30" placeholder="Value 4">
+            <input type="number" class="val-input" value="25" placeholder="Value 5">
+        </div>
+
+        <button onclick="updateApp()">Update & Plot</button>
+        
+        <div class="result">
+            Total Sum: <span id="total-sum">0</span>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="myChart"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
